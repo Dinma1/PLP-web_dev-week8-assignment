@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinma-Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="about.html">
+    <link rel="stylesheet" href="contact.html">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo">Dinma-Cuisine</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" onclick="showPage('home')">Home</a></li>
+                    <li><a href="about.html" onclick="showPage('about')">About</a></li>
+                    <li><a href="contact.html" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+                <div class="cta-buttons">
+                    <a href="index.html" class="btn btn-outline" onclick="showPage('home')">Explore</a>
+                    <a href="#" class="btn btn-outline" onclick="alert('Sign Up feature coming soon!')">Sign Up</a>
+                    <a href="#" class="btn btn-primary" onclick="alert('Login feature coming soon!')">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="container">
+                    <h1>Welcome to Dinma-Cuisine</h1>
+                    <p>Discover the rich and vibrant tastes of authentic Nigerian cuisine</p>
+                    <a href="#recipes" class="btn btn-primary" onclick="document.getElementById('recipes').scrollIntoView()">Explore Our Recipes</a>
+                </div>
+            </section>
+
+            <section id="recipes" class="container">
+                <div class="food-grid">
+                    <div class="food-card">
+                        <div class="food-image"><img src="./images/jollof.jpeg" alt="jollof rice"></div>
+                        <div class="food-content">
+                            <h3>Jollof Rice</h3>
+                            <p>Nigeria's most famous dish - a flavorful one-pot rice dish that's perfect for any occasion.</p>
+                            <div class="recipe">
+                                <h4>Ingredients:</h4>
+                                <ul>
+                                    <li>3 cups long-grain rice</li>
+                                    <li>1 can tomato paste</li>
+                                    <li>1 large onion, chopped</li>
+                                    <li>3 bell peppers</li>
+                                    <li>2 tbsp vegetable oil</li>
+                                    <li>2 stock cubes</li>
+                                    <li>1 tsp curry powder</li>
+                                    <li>Salt and pepper to taste</li>
+                                </ul>
+                                <h4>Instructions:</h4>
+                                <ol>
+                                    <li>Blend tomatoes, peppers, and half the onion</li>
+                                    <li>Heat oil and fry remaining onions</li>
+                                    <li>Add tomato paste, fry for 5 minutes</li>
+                                    <li>Add blended mixture, cook for 15 minutes</li>
+                                    <li>Add rice, stock cubes, and seasonings</li>
+                                    <li>Add water, bring to boil, then simmer for 30 minutes</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image"><img src="./images/meat.jpeg" alt="pepper soup"></div>
+                        <div class="food-content">
+                            <h3>Pepper Soup</h3>
+                            <p>A spicy, aromatic broth that's perfect for cold days and celebrations.</p>
+                            <div class="recipe">
+                                <h4>Ingredients:</h4>
+                                <ul>
+                                    <li>1 kg goat meat or chicken</li>
+                                    <li>2 tbsp ground pepper soup spice</li>
+                                    <li>1 onion, chopped</li>
+                                    <li>2 stock cubes</li>
+                                    <li>Fresh scent leaves</li>
+                                    <li>Salt to taste</li>
+                                    <li>6 cups water</li>
+                                </ul>
+                                <h4>Instructions:</h4>
+                                <ol>
+                                    <li>Season and boil meat until tender</li>
+                                    <li>Add pepper soup spice and onions</li>
+                                    <li>Season with stock cubes and salt</li>
+                                    <li>Simmer for 10 minutes</li>
+                                    <li>Add scent leaves and cook for 2 minutes</li>
+                                    <li>Serve hot</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image"><img src="./images/Best-Friend-Restaurant-Egusi-Soup-In-Lagos-Mainland.jpg" alt="Egusi soup"></div>
+                        <div class="food-content">
+                            <h3>Egusi Soup</h3>
+                            <p>A nutritious soup made with ground melon seeds and leafy vegetables.</p>
+                            <div class="recipe">
+                                <h4>Ingredients:</h4>
+                                <ul>
+                                    <li>2 cups ground egusi seeds</li>
+                                    <li>500g assorted meat</li>
+                                    <li>1 bunch spinach or ugwu</li>
+                                    <li>3 tbsp palm oil</li>
+                                    <li>1 onion, chopped</li>
+                                    <li>2 stock cubes</li>
+                                    <li>Crayfish, ground</li>
+                                    <li>Salt and pepper</li>
+                                </ul>
+                                <h4>Instructions:</h4>
+                                <ol>
+                                    <li>Cook meat with seasonings until tender</li>
+                                    <li>Heat palm oil, add onions</li>
+                                    <li>Add ground egusi and fry for 5 minutes</li>
+                                    <li>Add meat stock gradually</li>
+                                    <li>Add meat and crayfish, simmer 15 minutes</li>
+                                    <li>Add vegetables and cook for 5 minutes</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image"><img src="./images/suya.jpeg" alt=""></div>
+                        <div class="food-content">
+                            <h3>Suya</h3>
+                            <p>Spicy grilled meat skewers seasoned with aromatic spice blend.</p>
+                            <div class="recipe">
+                                <h4>Ingredients:</h4>
+                                <ul>
+                                    <li>500g beef, sliced thin</li>
+                                    <li>3 tbsp suya spice (yaji)</li>
+                                    <li>1 tbsp vegetable oil</li>
+                                    <li>1 onion, sliced</li>
+                                    <li>Tomatoes, sliced</li>
+                                    <li>Cucumber, sliced</li>
+                                    <li>Wooden skewers</li>
+                                </ul>
+                                <h4>Instructions:</h4>
+                                <ol>
+                                    <li>Marinate beef with oil and half the suya spice</li>
+                                    <li>Thread meat onto skewers</li>
+                                    <li>Grill over hot coals for 10-15 minutes</li>
+                                    <li>Turn frequently and baste with oil</li>
+                                    <li>Sprinkle remaining spice before serving</li>
+                                    <li>Serve with onions, tomatoes, and cucumber</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="food-card">
+                        <div class="food-image"><img src="./images/puff.jpg" alt="Puff puff"></div>
+                        <div class="food-content">
+                            <h3>Puff Puff</h3>
+                            <p>Sweet, fluffy deep-fried balls that make the perfect snack or dessert.</p>
+                            <div class="recipe">
+                                <h4>Ingredients:</h4>
+                                <ul>
+                                    <li>3 cups all-purpose flour</li>
+                                    <li>1/2 cup sugar</li>
+                                    <li>1 tsp active dry yeast</li>
+                                    <li>1/2 tsp salt</li>
+                                    <li>1 tsp nutmeg</li>
+                                    <li>1 1/4 cups warm water</li>
+                                    <li>Vegetable oil for deep frying</li>
+                                </ul>
+                                <h4>Instructions:</h4>
+                                <ol>
+                                    <li>Mix flour, sugar, yeast, salt, and nutmeg</li>
+                                    <li>Add warm water gradually to form smooth batter</li>
+                                    <li>Cover and let rise for 1 hour</li>
+                                    <li>Heat oil to 350°F (175°C)</li>
+                                    <li>Drop spoonfuls of batter into oil</li>
+                                    <li>Fry until golden brown, about 3-4 minutes</li>
+                                    <li>Drain on paper towels and serve warm</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dinma-Cuisine</h3>
+                    <p>Bringing authentic Nigerian cuisine to your kitchen, one recipe at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html" onclick="showPage('home')">Home</a></p>
+                    <p><a href="about.html" onclick="showPage('about')">About Us</a></p>
+                    <p><a href="contact.html" onclick="showPage('contact')">Contact</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Featured Recipes</h3>
+                    <p>Jollof Rice</p>
+                    <p>Pepper Soup</p>
+                    <p>Egusi Soup</p>
+                    <p>Suya</p>
+                    <p>Puff Puff</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <p>info@dinma-cuisine.com</p>
+                    <p>+234 913 096 5043</p>
+                    <p>Lagos, Nigeria</p>
+                </div>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1rem;">
+                <p>&copy; 2025 Dinma-Cuisine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
